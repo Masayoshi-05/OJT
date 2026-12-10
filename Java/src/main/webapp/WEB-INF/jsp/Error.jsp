@@ -1,7 +1,7 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 	<%@ page import="definition.key.ErrorKeys" %>
 		<%@ page import="definition.key.EmployeeKeys" %>
-		<%@ page import="definition.paths.Paths" %>
+		<%@ page import="definition.path.Paths" %>
 		
 			<!DOCTYPE html>
 			<html lang="ja">

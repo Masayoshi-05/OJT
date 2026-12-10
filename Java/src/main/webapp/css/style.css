@@ -5,47 +5,47 @@
 	font-size: 20px;
 }
 
-.formRow {
+.form-row {
 	display: grid;
-	grid-template-columns: 180px 380px;
-	column-gap: 140px;
+	grid-template-columns: 180px 700px;
+	column-gap: 120px;
 }
 
-.formRow label {
+.form-row label {
 	text-align: right;
 	padding-top: 4px;
 	font-size: 16px;
 }
 
-.inputArea {
+.input-area {
 	width: 100%;
 }
 
-.inputArea>input {
+.input-area>input {
 	box-sizing: border-box;
 	width: 100%;
 }
 
-.nameInputs {
+.name-inputs {
 	display: flex;
 	gap: 38px;
 }
 
-.nameInputs input {
+.name-inputs input {
 	box-sizing: border-box;
-	width: 181px;
+	width: 331px;
 }
 
-.displayArea {
+.display-area {
 	width: 100%;
 }
 
-.displayValue {
+.display-value {
 	min-height: 28px;
 	line-height: 28px;
 }
 
-.errorMessage {
+.error-message {
 	color: #d9534f;
 	min-height: 18px;
 	padding: 4px 8px;
@@ -55,8 +55,8 @@
 	width: fit-content;
 }
 
-.requiredText {
-	width: 725px;
+.required-text {
+	width: 1000px;
 	text-align: right;
 	color: red;
 	font-size: 13px;
@@ -64,44 +64,44 @@
 	margin-bottom: 28px;
 }
 
-.pageHeader {
-	width: 725px;
+.page-header {
+	width: 1000px;
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 	margin-bottom: 30px;
 }
 
-.pageHeader h2 {
+.page-header h2 {
 	margin: 0;
 }
 
-.pageHeader a {
+.page-header a {
 	color: blue;
 	font-size: 13px;
 	font-weight: bold;
 	text-decoration: none;
 }
 
-.singleButtonArea {
-	width: 725px;
+.single-button-area {
+	width: 1000px;
 	text-align: right;
 }
 
-.doubleButtonArea {
-	width: 725px;
+.double-button-area {
+	width: 1000px;
 	display: flex;
 	justify-content: space-between;
 }
 
-.searchArea {
-    width: 725px;
+.search-area {
+    width: 1000px;
     border: 1px solid rgb(0, 0, 0);
     border-radius: 4px;
     margin-bottom: 20px;
 }
 
-.searchArea summary {
+.search-area summary {
     text-align: center;
 	border: 1px solid rgb(0, 0, 0);
     padding: 10px;
@@ -110,63 +110,92 @@
     font-weight: bold;
 }
 
-.searchArea table {
+.search-area table {
     width: 100%;
     padding: 10px;
 }
 
-.searchArea td {
+.search-area td {
     padding: 5px;
 }
 
-.searchArea input[type="text"] {
+.search-area input[type="text"] {
     width: 100%;
 }
 
-.searchButtonArea {
+.search-button-area {
     display: flex;
     justify-content: space-between;
     padding: 10px;
 }
 
-.pagingButtons {
-	width: 725px;
+.paging-buttons {
+	width: 1000px;
 	gap: 20px;
 	display: flex;
 	justify-content: space-between;
 }
 
-.currentPage {
+.current-page {
 	text-align: center;
 }
 
-.pageInfo {
-	width: 725px;
+.page-info {
+	width: 1000px;
 	text-align: center;
 	font-weight: bold;
 }
 
-.pagingButtons {
-	width: 725px;
+.paging-buttons {
+	width: 1000px;
 	display: flex;
 	justify-content: space-between;
 }
 
-.pageNums {
+.employee-num-in-list {
+	width: 70px;
+	text-align: center;
+}
+
+.date-in-list {
+	width: 90px;
+	text-align: center;
+}
+
+.name-in-list {
+	width: 220px;
+	word-break: break-all;
+	overflow-wrap: break-word;
+	text-align: center;
+}
+
+.email-in-list {
+	width: 220px;
+	word-break: break-all;
+	overflow-wrap: break-word;
+	text-align: center;
+}
+
+.button-in-list {
+	width: 40px;
+	text-align: center;
+}
+
+.page-nums {
 	gap: 10px;
 	display: flex;
 }
 
-.pageJump {
+.page-jump {
 	gap: 30px;
 	display: flex;
 }
 
-.pagePlaceholder{
+.page-placeholder{
 	display:inline-block;
 	width:28px;
 }
 
-.employeeTable{
-	width: 725px;
+.employee-table{
+	width: 1000px;
 }

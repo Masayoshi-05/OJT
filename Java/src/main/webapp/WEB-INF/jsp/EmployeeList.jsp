@@ -144,31 +144,31 @@
 
 			<% for(Employee employee : employees){ %>
 				<tr class="employeeRow" display="none">
-					<td>
-						<%= employee.getEmployeeNum() %>
+					<td class="employeeNumInList">
+						<%= employee.getEmployeeNum() %></div>
 					</td>
-					<td>
-						<%= employee.getKanjiLastName() %> <%= employee.getKanjiFirstName() %>
+					<td class="nameInList">
+						<%= employee.getKanjiLastName() %>　<%= employee.getKanjiFirstName() %></div>
 					</td>
-					<td>
-						<%= employee.getRomanLastName() %> <%= employee.getRomanFirstName() %>
+					<td class="nameInList">
+						<%= employee.getRomanLastName() %>　<%= employee.getRomanFirstName() %></div>
 					</td>
-					<td>
-						<%= employee.getEmail() == null || employee.getEmail().isEmpty() ? "未登録" : employee.getEmail() %>
+					<td class="emailInList">
+						<%= employee.getEmail() == null || employee.getEmail().isEmpty() ? "未登録" : employee.getEmail() %></div>
 					</td>
-					<td>
-						<%= employee.getBirthday() == null || employee.getBirthday().isEmpty() ? "未登録" : employee.getBirthday() %>
+					<td class="dateInList">
+						<%= employee.getBirthday() == null || employee.getBirthday().isEmpty() ? "未登録" : employee.getBirthday() %></div>
 					</td>
-					<td>
-						<%= employee.getJoinDate() == null || employee.getJoinDate().isEmpty() ? "未登録" : employee.getJoinDate() %>
+					<td class="dateInList">
+						<%= employee.getJoinDate() == null || employee.getJoinDate().isEmpty() ? "未登録" : employee.getJoinDate() %></div>
 					</td>
-					<td>
+					<td class="buttonInList">
 						<form action="EmployeeUpdateInput" method="post">
 							<input type="hidden" name="<%= EmployeeKeys.ID %>" value="<%= employee.getId() %>">
 							<input type="submit" value="更新">
 						</form>
 					</td>
-					<td>
+					<td class="buttonInList">
 						<form action="EmployeeDeleteConfirm" method="post">
 							<input type="hidden" name="<%= EmployeeKeys.ID %>" value="<%= employee.getId() %>">
 							<input type="submit" value="削除">
@@ -241,8 +241,19 @@
 		pagingButtonsBottom.innerHTML = "";
 
 		if(rows.length === 0){
-			pagingButtonsTop.innerHTML = `<strong>1</strong>`;
-			pagingButtonsBottom.innerHTML = `<strong>1</strong>`;
+			pagingButtonsTop.innerHTML = 
+			`<span class="pagePlaceholder"></span>
+			<span class="pagePlaceholder"></span>
+			<strong>1</strong>
+			<span class="pagePlaceholder"></span>
+			<span class="pagePlaceholder"></span>`;
+			
+			pagingButtonsBottom.innerHTML = 
+			`<span class="pagePlaceholder"></span>
+			<span class="pagePlaceholder"></span>
+			<strong>1</strong>
+			<span class="pagePlaceholder"></span>
+			<span class="pagePlaceholder"></span>`;
 		    return;
 		}
 		
