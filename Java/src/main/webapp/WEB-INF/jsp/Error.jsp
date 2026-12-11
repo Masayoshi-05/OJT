@@ -19,7 +19,7 @@
 
 				<div class="message">問題が発生しました。</div>
 
-				<div class="singleButtonArea">
+				<div class="single-button-area">
 					<form action="<%= request.getContextPath() %><%= Paths.LIST_SERVLET_PATH %>" method="get">
 						<button type="submit">一覧表示画面に戻る</button>
 					</form>

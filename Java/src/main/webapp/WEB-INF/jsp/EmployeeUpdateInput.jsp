@@ -18,7 +18,7 @@
 		</head>
 
 		<body>
-			<div class="pageHeader">
+			<div class="page-header">
 				<h2>社員情報を入力</h2>
 				<a href="<%= request.getContextPath() %><%= Paths.LIST_SERVLET_PATH %>">
 					<一覧表示画面に戻る </a>
@@ -26,94 +26,94 @@
 
 			<form id="employeeForm" action="<%= request.getContextPath() %><%= Paths.UPDATE_CONFIRM_SERVLET_PATH %>" method="post">
 
-				<div class="formRow">
+				<div class="form-row">
 					<label for="employeeNum">社員番号*</label>
 
-					<div class="inputArea">
+					<div class="input-area">
 						<input type="text" id="employeeNum" name="<%= EmployeeKeys.EMPLOYEE_NUM %>"
 							value="${sessionScope.employee.employeeNum}" maxlength="4" placeholder="(例)1234">
-						<div class="errorMessage" id="employeeNumError">
+						<div class="error-message" id="employeeNumError">
 							${validationErrors.employeeNumError}
 							${duplicationErrors.employeeNumError}
 						</div>
 					</div>
 				</div>
 
-				<div class="formRow">
+				<div class="form-row">
 					<label>姓・名(漢字)*</label>
 
-					<div class="inputArea">
-						<div class="nameInputs">
+					<div class="input-area">
+						<div class="name-inputs">
 							<input type="text" id="kanjiLastName" name="<%= EmployeeKeys.KANJI_LAST_NAME %>"
 								value="${sessionScope.employee.kanjiLastName}" placeholder="(例)山田" maxlength="30">
 
 							<input type="text" id="kanjiFirstName" name="<%= EmployeeKeys.KANJI_FIRST_NAME %>"
 								value="${sessionScope.employee.kanjiFirstName}" maxlength="30" placeholder="(例)太郎">
 						</div>
-						<div class="errorMessage" id="kanjiNameError">
+						<div class="error-message" id="kanjiNameError">
 							${validationErrors.kanjiNameError}
 						</div>
 					</div>
 				</div>
 
-				<div class="formRow">
+				<div class="form-row">
 					<label>姓・名(ローマ字)*</label>
 
-					<div class="inputArea">
-						<div class="nameInputs">
+					<div class="input-area">
+						<div class="name-inputs">
 							<input type="text" id="romanLastName" name="<%= EmployeeKeys.ROMAN_LAST_NAME %>"
 								value="${sessionScope.employee.romanLastName}" placeholder="(例)yamada" maxlength="30">
 
 							<input type="text" id="romanFirstName" name="<%= EmployeeKeys.ROMAN_FIRST_NAME %>"
 								value="${sessionScope.employee.romanFirstName}" placeholder="(例)taro" maxlength="30">
 						</div>
-						<div class="errorMessage" id="romanNameError">
+						<div class="error-message" id="romanNameError">
 							${validationErrors.romanNameError}
 						</div>
 					</div>
 				</div>
 
-				<div class="formRow">
+				<div class="form-row">
 					<label for="email">メールアドレス</label>
 
-					<div class="inputArea">
+					<div class="input-area">
 						<input type="text" id="email" name="<%= EmployeeKeys.EMAIL %>" value="${sessionScope.employee.email}"
 							maxlength="100" placeholder="(例)yamada.taro@example.com">
-						<div class="errorMessage" id="emailError">
+						<div class="error-message" id="emailError">
 							${validationErrors.emailError}
 							${duplicationErrors.emailError}
 						</div>
 					</div>
 				</div>
 
-				<div class="formRow">
+				<div class="form-row">
 					<label for="birthday">生年月日</label>
 
-					<div class="inputArea">
+					<div class="input-area">
 						<input type="date" id="birthday" name="<%= EmployeeKeys.BIRTHDAY %>"
 							value="${sessionScope.employee.birthday}">
-						<div class="errorMessage" id="birthdayError">
+						<div class="error-message" id="birthdayError">
 							${validationErrors.birthdayError}
 						</div>
 					</div>
 				</div>
 
-				<div class="formRow">
+				<div class="form-row">
 					<label for="joinDate">入社年月日</label>
 
-					<div class="inputArea">
+					<div class="input-area">
 						<input type="date" id="joinDate" name="<%= EmployeeKeys.JOIN_DATE %>"
 							value="${sessionScope.employee.joinDate}">
-						<div class="errorMessage" id="joinDateError">
+						<div class="error-message" id="joinDateError">
 							${validationErrors.joinDateError}
 						</div>
 					</div>
 				</div>
 
-				<div class="requiredText">
+				<div class="required-text">
 					*は入力必須項目
 				</div>
-				<div class="singleButtonArea">
+				<div class="single-button-area">
 					<button type="submit">確認</button>
 				</div>
 			</form>

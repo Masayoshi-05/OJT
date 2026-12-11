@@ -23,19 +23,19 @@
 	</head>
 
 	<body>
-		<div class="errorMessage" id="employeeList">
+		<div class="error-message" id="employeeList">
 			${generalError.errorValue}
 		</div>
-		<div class="pageHeader">
+		<div class="page-header">
 			<h2>社員情報一覧</h2>
 		</div>
-		<div class="singleButtonArea">
+		<div class="single-button-area">
 			<form id="employeeForm" action="<%= request.getContextPath() %><%= Paths.REGISTER_INPUT_SERVLET_PATH %>"
 				method="get">
 				<button type="submit">社員情報の新規登録</button>
 			</form>
 		</div>
-		<details class="searchArea">
+		<details class="search-area">
 			<summary>検索</summary>
 			<form action="EmployeeList" method="post">
 				<table>
@@ -116,20 +116,20 @@
 					</tr>
 				</table>
 
-				<div class="searchButtonArea">
+				<div class="search-button-area">
 					<input type="button" value="検索条件をクリア" onclick="clearSearchForm()">
 					<input type="submit" value="検索">
 				</div>
 			</form>
 		</details>
 		
-		<div class="pageInfo" id="pageInfoTop">
+		<div class="page-info" id="pageInfoTop">
 		</div>
 		
-		<div class="pagingButtons" id="pagingButtonsTop">
+		<div class="paging-buttons" id="pagingButtonsTop">
 		</div>
 		
-		<table class="employeeTable" border="1">
+		<table class="employee-table" border="1">
 			
 			<tr>
 				<th>社員番号</th>
@@ -143,32 +143,32 @@
 			</tr>
 
 			<% for(Employee employee : employees){ %>
-				<tr class="employeeRow" display="none">
-					<td class="employeeNumInList">
-						<%= employee.getEmployeeNum() %></div>
+				<tr class="employee-row" display="none">
+					<td class="employee-num-in-list">
+						<%= employee.getEmployeeNum() %>
 					</td>
-					<td class="nameInList">
-						<%= employee.getKanjiLastName() %>　<%= employee.getKanjiFirstName() %></div>
+					<td class="name-in-list">
+						<%= employee.getKanjiLastName() %>　<%= employee.getKanjiFirstName() %>
 					</td>
-					<td class="nameInList">
-						<%= employee.getRomanLastName() %>　<%= employee.getRomanFirstName() %></div>
+					<td class="name-in-list">
+						<%= employee.getRomanLastName() %>　<%= employee.getRomanFirstName() %>
 					</td>
-					<td class="emailInList">
-						<%= employee.getEmail() == null || employee.getEmail().isEmpty() ? "未登録" : employee.getEmail() %></div>
+					<td class="email-in-list">
+						<%= employee.getEmail() == null || employee.getEmail().isEmpty() ? "未登録" : employee.getEmail() %>
 					</td>
-					<td class="dateInList">
-						<%= employee.getBirthday() == null || employee.getBirthday().isEmpty() ? "未登録" : employee.getBirthday() %></div>
+					<td class="date-in-list">
+						<%= employee.getBirthday() == null || employee.getBirthday().isEmpty() ? "未登録" : employee.getBirthday() %>
 					</td>
-					<td class="dateInList">
-						<%= employee.getJoinDate() == null || employee.getJoinDate().isEmpty() ? "未登録" : employee.getJoinDate() %></div>
+					<td class="date-in-list">
+						<%= employee.getJoinDate() == null || employee.getJoinDate().isEmpty() ? "未登録" : employee.getJoinDate() %>
 					</td>
-					<td class="buttonInList">
+					<td class="button-in-list">
 						<form action="EmployeeUpdateInput" method="post">
 							<input type="hidden" name="<%= EmployeeKeys.ID %>" value="<%= employee.getId() %>">
 							<input type="submit" value="更新">
 						</form>
 					</td>
-					<td class="buttonInList">
+					<td class="button-in-list">
 						<form action="EmployeeDeleteConfirm" method="post">
 							<input type="hidden" name="<%= EmployeeKeys.ID %>" value="<%= employee.getId() %>">
 							<input type="submit" value="削除">
@@ -179,10 +179,10 @@
 			<% } %>
 		</table>
 
-		<div class="pagingButtons" id="pagingButtonsBottom">
+		<div class="paging-buttons" id="pagingButtonsBottom">
 		</div>
 		
-		<div class="pageInfo" id="pageInfoBottom">
+		<div class="page-info" id="pageInfoBottom">
 		</div>
 	</body>
 
@@ -196,7 +196,7 @@
 	}
 	
 	const pageSize = 10;
-	const rows = document.querySelectorAll(".employeeRow");
+	const rows = document.querySelectorAll(".employee-row");
 	const totalPages = Math.ceil(rows.length / pageSize);
 	let currentPage = 1;
 	
@@ -242,23 +242,23 @@
 
 		if(rows.length === 0){
 			pagingButtonsTop.innerHTML = 
-			`<span class="pagePlaceholder"></span>
-			<span class="pagePlaceholder"></span>
+			`<span class="page-placeholder"></span>
+			<span class="page-placeholder"></span>
 			<strong>1</strong>
-			<span class="pagePlaceholder"></span>
-			<span class="pagePlaceholder"></span>`;
+			<span class="page-placeholder"></span>
+			<span class="page-placeholder"></span>`;
 			
 			pagingButtonsBottom.innerHTML = 
-			`<span class="pagePlaceholder"></span>
-			<span class="pagePlaceholder"></span>
+			`<span class="page-placeholder"></span>
+			<span class="page-placeholder"></span>
 			<strong>1</strong>
-			<span class="pagePlaceholder"></span>
-			<span class="pagePlaceholder"></span>`;
+			<span class="page-placeholder"></span>
+			<span class="page-placeholder"></span>`;
 		    return;
 		}
 		
 		const pageReturn = document.createElement("span");
-		pageReturn.className = "pageJump";
+		pageReturn.className = "page-jump";
 		if (currentPage > 1) {
 			pageReturn.innerHTML += `<button type="button" onclick="currentPage = 1; showPage();">
 					&lt;&lt;
@@ -269,12 +269,12 @@
 					&lt;
 				</button>`;
 		}else{
-			pageReturn.innerHTML += `<span class="pagePlaceholder"></span>`
-			pageReturn.innerHTML += `<span class="pagePlaceholder"></span>`
+			pageReturn.innerHTML += `<span class="page-placeholder"></span>`
+			pageReturn.innerHTML += `<span class="page-placeholder"></span>`
 		}
 
 		const pageNums = document.createElement("span");
-		pageNums.className = "pageNums";
+		pageNums.className = "page-nums";
 		let startPage;
 		let endPage;
 
@@ -324,7 +324,7 @@
 		}
 
 		const pageSkip = document.createElement("span");
-		pageSkip.className = "pageJump";
+		pageSkip.className = "page-jump";
 
 		if (currentPage < totalPages
 		) {
@@ -338,8 +338,8 @@
 					&gt;&gt;
 				</button>`;
 		}else{
-			pageSkip.innerHTML += `<span class="pagePlaceholder"></span>`
-			pageSkip.innerHTML += `<span class="pagePlaceholder"></span>`
+			pageSkip.innerHTML += `<span class="page-placeholder"></span>`
+			pageSkip.innerHTML += `<span class="page-placeholder"></span>`
 		}
 
 		const pagingHtml =

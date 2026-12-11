@@ -18,62 +18,62 @@
 
 				<div class="message">以下の内容で社員情報を更新いたします。よろしいですか？</div>
 
-				<div class="formRow">
+				<div class="form-row">
 					<label>社員番号</label>
-					<div class="displayArea">
-						<div class="displayValue">${sessionScope.employee.employeeNum}</div>
-						<div class="displayValue"></div>
+					<div class="display-area">
+						<div class="display-value">${sessionScope.employee.employeeNum}</div>
+						<div class="display-value"></div>
 					</div>
 				</div>
 
-				<div class="formRow">
+				<div class="form-row">
 					<label>氏名(漢字)</label>
-					<div class="displayArea">
-						<div class="displayValue">
+					<div class="display-area">
+						<div class="display-value">
 							<span>${sessionScope.employee.kanjiLastName}</span>
 							<span>${sessionScope.employee.kanjiFirstName}</span>
 						</div>
-						<div class="displayValue"></div>
+						<div class="display-value"></div>
 					</div>
 				</div>
 
-				<div class="formRow">
+				<div class="form-row">
 					<label>氏名(ローマ字)</label>
-					<div class="displayArea">
-						<div class="displayValue">
+					<div class="display-area">
+						<div class="display-value">
 							<span>${sessionScope.employee.romanLastName}</span>
 							<span>${sessionScope.employee.romanFirstName}</span>
 						</div>
-						<div class="displayValue"></div>
+						<div class="display-value"></div>
 					</div>
 				</div>
 
-				<div class="formRow">
+				<div class="form-row">
 					<label>メールアドレス</label>
 
-					<div class="displayArea">
-						<div class="displayValue">${sessionScope.employee.email}</div>
-						<div class="displayValue"></div>
+					<div class="display-area">
+						<div class="display-value">${sessionScope.employee.email}</div>
+						<div class="display-value"></div>
 					</div>
 				</div>
 
-				<div class="formRow">
+				<div class="form-row">
 					<label>生年月日</label>
-					<div class="displayArea">
-						<div class="displayValue">${sessionScope.employee.birthday}</div>
-						<div class="displayValue"></div>
+					<div class="display-area">
+						<div class="display-value">${sessionScope.employee.birthday}</div>
+						<div class="display-value"></div>
 					</div>
 				</div>
 
-				<div class="formRow">
+				<div class="form-row">
 					<label>入社年月日</label>
-					<div class="displayArea">
-						<div class="displayValue">${sessionScope.employee.joinDate}</div>
-						<div class="displayValue"></div>
+					<div class="display-area">
+						<div class="display-value">${sessionScope.employee.joinDate}</div>
+						<div class="display-value"></div>
 					</div>
 				</div>
 
-				<div class="doubleButtonArea">
+				<div class="double-button-area">
 					<form action="<%= request.getContextPath() %><%= Paths.UPDATE_INPUT_SERVLET_PATH %>" method="get">
 						<button type="submit">入力画面に戻る</button>
 					</form>
