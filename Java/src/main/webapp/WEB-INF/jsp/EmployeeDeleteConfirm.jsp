@@ -20,7 +20,7 @@
 
 				<div class="form-row">
 					<label>社員番号</label>
-					<div class="display-rrea">
+					<div class="display-area">
 						<div class="display-value">${sessionScope.employee.employeeNum}</div>
 						<div class="display-value"></div>
 					</div>
