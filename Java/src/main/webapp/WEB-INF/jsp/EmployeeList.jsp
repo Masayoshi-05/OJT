@@ -5,6 +5,8 @@
 <%@ page import="data.employee.Employee" %>
 <%@ page import="data.employee.IsCheckedEmployee" %>
 
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+
 <% List<Employee> employees = (List<Employee>)request.getAttribute(EmployeeKeys.EMPLOYEES); %>
 <% IsCheckedEmployee isCheckedEmployee = (IsCheckedEmployee)request.getAttribute(EmployeeKeys.IS_CHECKED_EMPLOYEE);
 	if(isCheckedEmployee == null){
@@ -145,22 +147,22 @@
 			<% for(Employee employee : employees){ %>
 				<tr class="employee-row" display="none">
 					<td class="employee-num-in-list">
-						<%= employee.getEmployeeNum() %>
+						<c:out value="<%= employee.getEmployeeNum() %>"/>
 					</td>
 					<td class="name-in-list">
-						<%= employee.getKanjiLastName() %>　<%= employee.getKanjiFirstName() %>
+						<c:out value="<%= employee.getKanjiLastName() %>"/>　<c:out value="<%= employee.getKanjiFirstName() %>"/>
 					</td>
 					<td class="name-in-list">
-						<%= employee.getRomanLastName() %>　<%= employee.getRomanFirstName() %>
+						<c:out value="<%= employee.getRomanLastName() %>"/>　<c:out value="<%= employee.getRomanFirstName() %>"/>
 					</td>
 					<td class="email-in-list">
-						<%= employee.getEmail() == null || employee.getEmail().isEmpty() ? "未登録" : employee.getEmail() %>
+						<c:out value='<%= employee.getEmail() == null || employee.getEmail().isEmpty() ? "未登録" : employee.getEmail() %>'/>
 					</td>
 					<td class="date-in-list">
-						<%= employee.getBirthday() == null || employee.getBirthday().isEmpty() ? "未登録" : employee.getBirthday() %>
+						<c:out value='<%= employee.getBirthday() == null || employee.getBirthday().isEmpty() ? "未登録" : employee.getBirthday() %>'/>
 					</td>
 					<td class="date-in-list">
-						<%= employee.getJoinDate() == null || employee.getJoinDate().isEmpty() ? "未登録" : employee.getJoinDate() %>
+						<c:out value='<%= employee.getJoinDate() == null || employee.getJoinDate().isEmpty() ? "未登録" : employee.getJoinDate() %>'/>
 					</td>
 					<td class="button-in-list">
 						<form action="EmployeeUpdateInput" method="post">
