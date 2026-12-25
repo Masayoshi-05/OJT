@@ -3,6 +3,8 @@
 		<%@ page import="definition.key.EmployeeKeys" %>
 		<%@ page import="definition.path.Paths" %>
 
+		<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+		
 			<!DOCTYPE html>
 			<html lang="ja">
 
@@ -21,8 +23,9 @@
 				<div class="form-row">
 					<label>社員番号</label>
 					<div class="display-area">
-						<div class="display-value">${sessionScope.employee.employeeNum}</div>
-						<div class="display-value"></div>
+						<div class="display-value">
+							<c:out value="${sessionScope.employee.employeeNum}"/>
+						</div>
 					</div>
 				</div>
 
@@ -30,10 +33,9 @@
 					<label>氏名(漢字)</label>
 					<div class="display-area">
 						<div class="display-value">
-							<span>${sessionScope.employee.kanjiLastName}</span>
-							<span>${sessionScope.employee.kanjiFirstName}</span>
+							<span><c:out value="${sessionScope.employee.kanjiLastName}"/></span>
+							<span><c:out value="${sessionScope.employee.kanjiFirstName}"/></span>
 						</div>
-						<div class="display-value"></div>
 					</div>
 				</div>
 
@@ -41,35 +43,36 @@
 					<label>氏名(ローマ字)</label>
 					<div class="display-area">
 						<div class="display-value">
-							<span>${sessionScope.employee.romanLastName}</span>
-							<span>${sessionScope.employee.romanFirstName}</span>
+							<span><c:out value="${sessionScope.employee.romanLastName}"/></span>
+							<span><c:out value="${sessionScope.employee.romanFirstName}"/></span>
 						</div>
-						<div class="display-value"></div>
 					</div>
 				</div>
 
 				<div class="form-row">
 					<label>メールアドレス</label>
-
 					<div class="display-area">
-						<div class="display-value">${sessionScope.employee.email}</div>
-						<div class="display-value"></div>
+						<div class="display-value">
+							<c:out value="${sessionScope.employee.email}"/>
+						</div>
 					</div>
 				</div>
 
 				<div class="form-row">
 					<label>生年月日</label>
 					<div class="display-area">
-						<div class="display-value">${sessionScope.employee.birthday}</div>
-						<div class="display-value"></div>
+						<div class="display-value">
+							<c:out value="${sessionScope.employee.birthday}"/>
+						</div>
 					</div>
 				</div>
 
 				<div class="form-row">
 					<label>入社年月日</label>
 					<div class="display-area">
-						<div class="display-value">${sessionScope.employee.joinDate}</div>
-						<div class="display-value"></div>
+						<div class="display-value">
+							<c:out value="${sessionScope.employee.joinDate}"/>
+						</div>
 					</div>
 				</div>
 
